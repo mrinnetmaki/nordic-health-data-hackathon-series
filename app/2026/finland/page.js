@@ -323,7 +323,7 @@ function FinnishHealthDataHackathon() {
         </p>
         <p>
           The results are collected and published gradually on this website. See the <Link
-          href="./finland/results">Results</Link> page. There are already some initial results
+          href="./results">Results</Link> page. There are already some initial results
           published, presenting some tools and libraries related to the topics of the tracks.
         </p>
       </section>
