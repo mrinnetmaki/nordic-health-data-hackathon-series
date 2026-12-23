@@ -29,6 +29,11 @@ function Home() {
           alt=""
         />
       </picture>
+      <p className="highlight call-to-action">
+        This is an archive page for the Nordic Health Data Hackathon series of 2025 and 2026. See
+        the <Link href="/2027">page for 2027</Link> for the Nordic Health Data Hackathon series in
+        2027.
+      </p>
       <section id="background">
         <a href="#background"><h2>Back&shy;ground</h2></a>
         <p>
